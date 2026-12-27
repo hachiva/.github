@@ -1,8 +1,12 @@
 # Hachiva
 
-**Building focused software for complex information workflows.**
+**A software development studio that loves problems.**
 
-Hachiva designs and develops software products that help people organize information, manage complex processes, and work with greater clarity.
+We build our own digital ventures and develop tailored software solutions for businesses.
+
+Our approach combines product strategy, design, and software engineering.
+
+**See. Choose. Move.**
 
 ## What We’re Building
 
